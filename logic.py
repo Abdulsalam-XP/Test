@@ -89,10 +89,6 @@ def addTask(title, dueDate, description):
     if dueDate.strip() == "":
         return False, "Due date cannot be empty"
 
-    # check that the description is not empty
-    if description.strip() == "":
-        return False, "Description cannot be empty"
-
     taskIdCounter += 1
 
     # create a new task dictionary and add it to the tasks list
